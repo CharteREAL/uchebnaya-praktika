@@ -26,7 +26,7 @@
 
 ## Скриншоты
 
-| | |
+| Экран | Экран |
 | --- | --- |
 | ![Категории](docs/screenshots/02-categories.jpg) | ![Каталог](docs/screenshots/03-catalog.jpg) |
 | ![Категория](docs/screenshots/04-category.jpg) | ![Товар](docs/screenshots/05-product.jpg) |
