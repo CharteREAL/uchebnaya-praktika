@@ -1,0 +1,26 @@
+# Зависимости
+node_modules/
+.pnpm-store/
+
+# Переменные окружения
+.env
+.env.*
+!.env.example
+
+# Логи и системный мусор
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Python-кэш (скрипты в tools/)
+__pycache__/
+*.pyc
+.venv/
+
+# Редакторы
+.idea/
+.vscode/
